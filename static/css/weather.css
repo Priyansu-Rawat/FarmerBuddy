@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Background */
+body {
+  background-color: rgb(238, 238, 228);
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+/* Main container */
+.weather-container {
+  display: grid;
+  grid-template-columns: 5% 90% 5%;
+  grid-template-rows: 15% 20% 55% 10%;
+  height: 100vh;
+}
+
+/* Heading */
+.weather-heading {
+  grid-column: 2/3;
+  grid-row: 1/2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-heading h2 {
+  font-size: 2.5rem;
+}
+
+/* Search Box */
+.search-box {
+  grid-column: 2/3;
+  grid-row: 2/3;
+  background-color: rgb(234, 255, 205);
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box input {
+  width: 60%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  background-color: rgb(9, 240, 9);
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px black;
+  cursor: pointer;
+}
+
+.search-box button:active {
+  box-shadow: inset 0px 0px 5px black;
+}
+
+/* Weather Card */
+.weather-card {
+  grid-column: 2/3;
+  grid-row: 3/4;
+
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px black;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* City Name */
+.weather-card h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Weather Details */
+.weather-card p {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+

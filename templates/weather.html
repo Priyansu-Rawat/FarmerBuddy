@@ -1,0 +1,41 @@
+{% extends "index.html" %}
+
+{% block content %}
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/weather.css') }}">
+<script defer src="{{ url_for('static', filename='js/weather.js') }}"></script>
+
+<div class="weather-container">
+
+  <!-- Heading -->
+  <div class="weather-heading">
+    <h2>🌦️ Weather Dashboard</h2>
+  </div>
+
+  <!-- Search Box -->
+  <div class="search-box">
+    <input type="text" id="search-id" placeholder="Enter city name...">
+    <button id="search-btn-id">Search</button>
+  </div>
+
+  <!-- Weather Result -->
+  <div class="weather-card">
+
+    <h3 id="place-name-id">--</h3>
+
+    <p>🌤️ Condition: <span id="weather-condition-id">--</span></p>
+    <p>🌡️ Temperature: <span id="temp-id">--</span></p>
+    <p>💧 Humidity: <span id="humidity-id">--</span></p>
+    <p>🌬️ Wind Speed: <span id="wind-speed-id">--</span></p>
+    <p>ضغط Pressure: <span id="pressure-id">--</span></p>
+    <p>👁️ Visibility: <span id="visibility-id">--</span></p>
+    <p>🌅 Sunrise: <span id="sunrise-id">--</span></p>
+    <p>🌇 Sunset: <span id="sunset-id">--</span></p>
+
+  </div>
+
+
+</div>
+
+{% endblock %}

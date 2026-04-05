@@ -1,0 +1,174 @@
+/* Reset */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Main container (same style as your app) */
+.calendar-container {
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(238, 238, 228);
+
+  display: grid;
+  grid-template-columns: 5% 90% 5%;
+  grid-template-rows: 10% 10% 60% 20%;
+}
+
+/* Heading */
+.calendar-heading {
+  grid-column: 2/3;
+  grid-row: 1/2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calendar-heading h2 {
+  font-size: 250%;
+  font-weight: 600;
+}
+
+/* Calendar Box */
+.calendar-box {
+  grid-column: 2/3;
+  grid-row: 3/4;
+
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px black;
+
+  padding: 20px;
+}
+
+/* Month title */
+#month-year {
+  text-align: center;
+  font-size: 180%;
+  margin-bottom: 15px;
+}
+
+/* Calendar grid */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+/* Day box */
+.day {
+  background-color: #e8f5e9;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.day:hover {
+  background-color: rgb(9, 240, 9);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Selected day */
+.day.active {
+  background-color: green;
+  color: white;
+}
+
+/* Farmer Info Section */
+.crop-info {
+  grid-column: 2/3;
+  grid-row: 4/5;
+
+  background-color: rgb(234, 255, 205);
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px black;
+
+  padding: 20px;
+}
+
+/* Titles */
+.crop-info h3 {
+  margin-bottom: 10px;
+}
+
+/* Crop text */
+#crop-text {
+  font-size: 110%;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* Extra farmer tips */
+.farmer-tips {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 0px 3px gray;
+}
+
+.farmer-tips p {
+  font-size: 95%;
+  margin: 5px 0;
+}
+
+/* Scroll style (like your table) */
+.calendar-box::-webkit-scrollbar {
+  width: 10px;
+}
+
+.calendar-box::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.calendar-box::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+button {
+  padding: 5px 10px;
+  border: none;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkgreen;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.smart-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.smart-controls input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+.smart-controls button {
+  background: green;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}

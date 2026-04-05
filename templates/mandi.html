@@ -1,0 +1,46 @@
+{% extends "index.html" %}
+
+{% block content %}
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/mandi.css') }}">
+<script defer src="{{ url_for('static', filename='js/mandi.js') }}"></script>
+
+<div class="container-mandi">
+
+  <!-- Heading -->
+  <div class="mandi-heading">
+    <h2>🌾 Mandi Crop Prices</h2>
+  </div>
+
+  <!-- Search Section -->
+  <div class="mandi-search">
+
+    <div class="mandi-input">
+      <input type="text" id="crop-name" placeholder="Enter crop (e.g. wheat)">
+    </div>
+
+    <div class="mandi-btn-div">
+      <button class="mandi-btn" onclick="getMandiPrice()">Search</button>
+    </div>
+
+  </div>
+
+  <!-- Results Section -->
+  <div class="mandi-table" id="mandi-result">
+
+    <!-- Default Header -->
+    <div class="mandi-card mandi-header">
+      <div>📍 State</div>
+      <div>🏪 Market</div>
+      <div>🌾 Crop</div>
+      <div>💰 Price</div>
+      <div>📅 Date</div>
+    </div>
+
+    <!-- Data will come here dynamically -->
+
+  </div>
+
+</div>
+
+{% endblock %}

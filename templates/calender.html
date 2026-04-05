@@ -1,0 +1,40 @@
+{% extends "index.html" %}
+
+{% block content %}
+<div class="smart-controls">
+
+  <input type="text" id="city-input" placeholder="Enter your city">
+  <button onclick="getSmartData()">Get Smart Advice</button>
+
+</div>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/calender_style.css') }}">
+<script defer src="{{ url_for('static', filename='js/calender.js') }}"></script>
+
+<div class="calendar-container">
+
+  <!-- Calendar -->
+  <div class="calendar-box">
+
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <button onclick="prevMonth()">⬅️</button>
+      <h3 id="month-year"></h3>
+      <button onclick="nextMonth()">➡️</button>
+    </div>
+
+    <div class="calendar-grid" id="calendar"></div>
+
+  </div>
+
+  <!-- Farmer Info -->
+  <div class="crop-info">
+    <h3>🌾 Crop Suggestion</h3>
+    <p id="crop-text">Click a date to see crop</p>
+
+    <div id="tips-box">
+      <p>💡 Farming tips will appear here</p>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}
